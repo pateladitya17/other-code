@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dynamic Table</title>
+</head>
+<body>
+  <div id="table-container"></div>
+
+  <script>
+    function createTable(rows, cols) {
+      let table = "<table border='1' cellspacing='0' cellpadding='25'>";
+      for (let i = 1; i <= rows; i++) {
+        table += "<tr>";
+        for (let j = 1; j <= cols; j++) {
+          table += "<td></td>";
+        }
+        table += "</tr>";
+      }
+      table += "</table>";
+      document.getElementById("table-container").innerHTML = table;
+    }
+
+    // Example: 4 rows, 5 columns
+    createTable(4, 5);
+  </script>
+</body>
+</html>

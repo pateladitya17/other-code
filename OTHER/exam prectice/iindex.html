@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Form</title>
+    <style>
+        /* General Body Styles */
+        body {
+            background-color: red; /* Red Background */
+            color: white;          /* White Font Color */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Container for Form */
+        .form-container {
+            margin: 50px auto;
+            padding: 20px;
+            max-width: 400px;
+            background-color: rgba(255, 255, 255, 0.1); /* Slightly Transparent White */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Form Elements */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input[type="text"], input[type="email"], input[type="password"] {
+            margin: 10px 0;
+            padding: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            background-color: white;
+            color: red;
+            border: none;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: lightgray;
+            color: red;
+        }
+
+        /* Adding Image */
+        .form-container img {
+            max-width: 100px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <!-- Image in Form -->
+        <img src="https://via.placeholder.com/100" alt="Form Logo">
+        
+        <h2>Registration Form</h2>
+
+        <form>
+            <!-- Input Fields -->
+            <input type="text" placeholder="Enter your name" required>
+            <input type="email" placeholder="Enter your email" required>
+            <input type="password" placeholder="Enter your password" required>
+            <input type="submit" value="Register">
+        </form>
+    </div>
+
+</body>
+</html>

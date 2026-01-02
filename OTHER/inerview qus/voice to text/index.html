@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>voice to text</title>
+</head>
+<body>
+    <h2>Voice to Text Convertor</h2>
+    <button id="btn"> Speak now</button>
+    <p id="output"></p>
+
+    <script>
+        const btn = document.getElementById("btn");
+        const output = document.getElementById("output");
+
+        btn.addEventListener("click", () => {
+            const recognition = new webkitSpeechRecognition();
+            recognition.lang = "en-us";
+            recognition.start();
+
+            recognition.onresult = (event) => {
+                output.textContent = event.results[0][0].transcript;
+            }
+        })
+    </script>
+</body>
+</html>
